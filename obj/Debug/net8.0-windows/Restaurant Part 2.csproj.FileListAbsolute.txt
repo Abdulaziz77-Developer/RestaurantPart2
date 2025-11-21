@@ -1,0 +1,16 @@
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\bin\Debug\net8.0-windows\Restaurant Part 2.exe
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\bin\Debug\net8.0-windows\Restaurant Part 2.deps.json
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\bin\Debug\net8.0-windows\Restaurant Part 2.runtimeconfig.json
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\bin\Debug\net8.0-windows\Restaurant Part 2.dll
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\bin\Debug\net8.0-windows\Restaurant Part 2.pdb
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant_Part_2.Form1.resources
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant Part 2.csproj.GenerateResource.cache
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant Part 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant Part 2.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant Part 2.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant Part 2.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant Part 2.dll
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\refint\Restaurant Part 2.dll
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant Part 2.pdb
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\Restaurant Part 2.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Документы\Visual Studio 2022\SRPProject\Restaurant Part 2\obj\Debug\net8.0-windows\ref\Restaurant Part 2.dll
